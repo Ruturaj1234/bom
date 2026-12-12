@@ -1,0 +1,98 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ── Helper functions ─────────────────────────────────────────────────────
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.role == 'admin';
+    }
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    // ── Users ────────────────────────────────────────────────────────────────
+    // Only backend (admin SDK) writes user profiles.
+    // Users can read their own. Admins can read all.
+    match /users/{uid} {
+      allow read:  if isOwner(uid) || isAdmin();
+      allow write: if false; // backend only
+    }
+
+    // ── Manufacturers ────────────────────────────────────────────────────────
+    match /manufacturers/{id} {
+      allow read:  if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // ── Categories ───────────────────────────────────────────────────────────
+    match /categories/{id} {
+      allow read:  if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // ── Products ─────────────────────────────────────────────────────────────
+    match /products/{id} {
+      allow read:  if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // ── Product Requests ─────────────────────────────────────────────────────
+    match /productRequests/{id} {
+      allow read:  if isAdmin() || (isSignedIn() && resource.data.requester_uid == request.auth.uid);
+      allow create: if isSignedIn();
+      allow update: if isAdmin();
+      allow delete: if false;
+    }
+
+    // ── Global Rule Profiles ─────────────────────────────────────────────────
+    // All authenticated users can read (engineers view in read-only).
+    // Only admins can write.
+    match /globalRuleProfiles/{id} {
+      allow read:  if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // ── Personal Rule Profiles ───────────────────────────────────────────────
+    // Engineers can only access their own profiles.
+    match /personalRuleProfiles/{id} {
+      allow read:  if isAdmin() || (isSignedIn() && resource.data.owner_uid == request.auth.uid);
+      allow create: if isSignedIn() && request.resource.data.owner_uid == request.auth.uid;
+      allow update: if isSignedIn() && resource.data.owner_uid == request.auth.uid;
+      allow delete: if isSignedIn() && resource.data.owner_uid == request.auth.uid;
+    }
+
+    // ── BOMs ─────────────────────────────────────────────────────────────────
+    match /boms/{bomId} {
+      allow read:  if isAdmin() || (isSignedIn() && resource.data.owner_uid == request.auth.uid);
+      allow create: if isSignedIn() && request.resource.data.owner_uid == request.auth.uid;
+      allow update: if isAdmin() || (isSignedIn() && resource.data.owner_uid == request.auth.uid);
+      allow delete: if false;
+
+      // Revisions subcollection — same ownership rules as parent BOM
+      match /revisions/{revisionId} {
+        allow read:  if isAdmin() || (isSignedIn() && get(/databases/$(database)/documents/boms/$(bomId)).data.owner_uid == request.auth.uid);
+        allow write: if false; // backend only
+      }
+    }
+
+    // ── Settings ─────────────────────────────────────────────────────────────
+    match /settings/{id} {
+      allow read:  if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // ── Audit Logs ───────────────────────────────────────────────────────────
+    match /auditLogs/{id} {
+      allow read:  if isAdmin();
+      allow write: if false; // backend only
+    }
+
+    // ── Everything else: deny ────────────────────────────────────────────────
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

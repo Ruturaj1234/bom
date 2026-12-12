@@ -1,0 +1,21 @@
+# ── Secrets (NEVER commit these) ──────────────────────────────────────────────
+backend/firebase-service-account.json
+backend/.env
+frontend/.env
+.env
+firebase-service-account.json
+# ── Python ────────────────────────────────────────────────────────────────────
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+*.log

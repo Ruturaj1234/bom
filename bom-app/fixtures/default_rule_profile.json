@@ -1,0 +1,875 @@
+{
+  "id": "global-rule-v3-draft",
+  "name": "Default Wilo BOM Rules v3",
+  "description": "Preliminary v3: timer voltage range comparison; retain review requirements for coordinated starter selection. Engineering approval required.",
+  "is_global": true,
+  "version": 3,
+  "status": "draft",
+  "electrical_defaults": {
+    "power_factor": 0.85,
+    "safety_factor": 1.25,
+    "control_voltage": 230,
+    "efficiency_ie3": 0.9,
+    "efficiency_ie5": 0.95,
+    "dol_max_kw": 7.5,
+    "star_delta_max_kw": 55.0
+  },
+  "component_rules": [
+    {
+      "id": "rule-dol-contactor",
+      "name": "DOL Starter — Power Contactor",
+      "description": "One power contactor per DOL pump",
+      "category": "Starter Components",
+      "category_id": "cat-contactor",
+      "scope": "pump",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "string",
+        "variable": "starter_type",
+        "operator": "eq",
+        "value": "DOL"
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "rated_current_a": {
+          "value": "$current_a",
+          "operator": "gte",
+          "unit": "A"
+        },
+        "coil_voltage_v": {
+          "value": "$control_voltage",
+          "operator": "eq",
+          "unit": "V AC"
+        },
+        "poles": 3,
+        "utilization_category": "AC-3",
+        "motor_operating_voltage_v": {
+          "value": "$supply_voltage",
+          "operator": "eq",
+          "unit": "V"
+        }
+      },
+      "notes": "Verify manufacturer AC-3 rating at motor operating voltage and duty."
+    },
+    {
+      "id": "rule-sd-main-contactor",
+      "name": "Star-Delta — Main Contactor",
+      "description": "One main contactor per Star-Delta pump",
+      "category": "Starter Components",
+      "category_id": "cat-contactor",
+      "scope": "pump",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "string",
+        "variable": "starter_type",
+        "operator": "eq",
+        "value": "STAR_DELTA"
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "coil_voltage_v": {
+          "value": "$control_voltage",
+          "operator": "eq",
+          "unit": "V AC"
+        },
+        "poles": 3,
+        "star_delta_motor_kw": {
+          "value": "$motor_kw",
+          "operator": "gte",
+          "unit": "kW"
+        },
+        "star_delta_position": "main",
+        "motor_operating_voltage_v": {
+          "value": "$supply_voltage",
+          "operator": "eq",
+          "unit": "V"
+        }
+      },
+      "notes": "Verify manufacturer-supported Star-Delta contactor selection. Keep unverified until a coordinated manufacturer starter selection is documented; individual AC-3 ratings do not establish starter position compatibility."
+    },
+    {
+      "id": "rule-sd-star-contactor",
+      "name": "Star-Delta — Star Contactor",
+      "description": "One star contactor per Star-Delta pump",
+      "category": "Starter Components",
+      "category_id": "cat-contactor",
+      "scope": "pump",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "string",
+        "variable": "starter_type",
+        "operator": "eq",
+        "value": "STAR_DELTA"
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "coil_voltage_v": {
+          "value": "$control_voltage",
+          "operator": "eq",
+          "unit": "V AC"
+        },
+        "poles": 3,
+        "star_delta_motor_kw": {
+          "value": "$motor_kw",
+          "operator": "gte",
+          "unit": "kW"
+        },
+        "star_delta_position": "star",
+        "motor_operating_voltage_v": {
+          "value": "$supply_voltage",
+          "operator": "eq",
+          "unit": "V"
+        }
+      },
+      "notes": "Verify star contactor sizing using manufacturer selection tables. Keep unverified until a coordinated manufacturer starter selection is documented; individual AC-3 ratings do not establish starter position compatibility."
+    },
+    {
+      "id": "rule-sd-delta-contactor",
+      "name": "Star-Delta — Delta Contactor",
+      "description": "One delta contactor per Star-Delta pump",
+      "category": "Starter Components",
+      "category_id": "cat-contactor",
+      "scope": "pump",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "string",
+        "variable": "starter_type",
+        "operator": "eq",
+        "value": "STAR_DELTA"
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "coil_voltage_v": {
+          "value": "$control_voltage",
+          "operator": "eq",
+          "unit": "V AC"
+        },
+        "poles": 3,
+        "star_delta_motor_kw": {
+          "value": "$motor_kw",
+          "operator": "gte",
+          "unit": "kW"
+        },
+        "star_delta_position": "delta",
+        "motor_operating_voltage_v": {
+          "value": "$supply_voltage",
+          "operator": "eq",
+          "unit": "V"
+        }
+      },
+      "notes": "Verify delta contactor sizing using manufacturer selection tables. Keep unverified until a coordinated manufacturer starter selection is documented; individual AC-3 ratings do not establish starter position compatibility."
+    },
+    {
+      "id": "rule-sd-timer",
+      "name": "Star-Delta Timer",
+      "description": "One Star-Delta timer per Star-Delta pump",
+      "category": "Starter Components",
+      "category_id": "cat-star-delta-timer",
+      "scope": "pump",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "string",
+        "variable": "starter_type",
+        "operator": "eq",
+        "value": "STAR_DELTA"
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "control_voltage_min_v": {
+          "value": "$control_voltage",
+          "operator": "lte",
+          "unit": "V AC"
+        },
+        "control_voltage_max_v": {
+          "value": "$control_voltage",
+          "operator": "gte",
+          "unit": "V AC"
+        }
+      },
+      "notes": "Verify supported voltage range and timing from manufacturer datasheet."
+    },
+    {
+      "id": "rule-vfd",
+      "name": "VFD Drive",
+      "description": "One variable frequency drive per VFD pump",
+      "category": "Starter Components",
+      "category_id": "cat-vfd",
+      "scope": "pump",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "string",
+        "variable": "starter_type",
+        "operator": "eq",
+        "value": "VFD"
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "rated_power_kw": {
+          "value": "$motor_kw",
+          "operator": "gte",
+          "unit": "kW"
+        },
+        "rated_output_current_a": {
+          "value": "$current_a",
+          "operator": "gte",
+          "unit": "A"
+        },
+        "supported_supply_voltage_v": {
+          "value": "$supply_voltage",
+          "operator": "eq",
+          "unit": "V"
+        }
+      },
+      "notes": "Verify supply voltage range, output current, operating duty and derating."
+    },
+    {
+      "id": "rule-mpcb",
+      "name": "Motor Protection Circuit Breaker",
+      "description": "One MPCB per pump for preliminary motor protection",
+      "category": "Protection",
+      "category_id": "cat-mpcb",
+      "scope": "pump",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "current_range_min_a": {
+          "value": "$current_a",
+          "operator": "lte",
+          "unit": "A"
+        },
+        "current_range_max_a": {
+          "value": "$current_a",
+          "operator": "gte",
+          "unit": "A"
+        }
+      },
+      "notes": "Motor current must fall inside adjustable range. Verify feeder topology and protection coordination."
+    },
+    {
+      "id": "rule-mpcb-addon",
+      "name": "MPCB Side Addon Block",
+      "description": "One MPCB auxiliary addon block per pump",
+      "category": "Protection",
+      "category_id": "cat-mpcb-addon",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 1,
+        "variable": "pump_count",
+        "constant": 0
+      },
+      "required_specs": {},
+      "notes": "Verify compatibility with selected MPCB model."
+    },
+    {
+      "id": "rule-mccb",
+      "name": "Main Incomer MCCB",
+      "description": "One 4-pole MCCB matching calculated incomer rating",
+      "category": "Protection",
+      "category_id": "cat-mccb",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "rated_current_a": {
+          "value": "$main_incomer_a",
+          "operator": "eq",
+          "unit": "A"
+        },
+        "poles": 4
+      },
+      "notes": "Do not automatically substitute a larger breaker. Verify fault level, cable capacity and protection coordination."
+    },
+    {
+      "id": "rule-rotary-handle",
+      "name": "MCCB Rotary Handle",
+      "description": "One extended rotary handle for main MCCB",
+      "category": "Protection",
+      "category_id": "cat-rotary-handle",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {},
+      "notes": "Verify compatibility with the selected MCCB model."
+    },
+    {
+      "id": "rule-mcb-control",
+      "name": "MCB — Control Circuit",
+      "description": "One 6A single-pole MCB per pump plus two spares",
+      "category": "Protection",
+      "category_id": "cat-mcb",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 1,
+        "variable": "pump_count",
+        "constant": 2
+      },
+      "required_specs": {
+        "rated_current_a": {
+          "value": 6,
+          "operator": "eq",
+          "unit": "A"
+        },
+        "poles": 1
+      },
+      "notes": "Retained project default. Verify control circuit protection requirements."
+    },
+    {
+      "id": "rule-mcb-instrumentation",
+      "name": "MCB — Instrumentation",
+      "description": "Two 16A double-pole MCBs",
+      "category": "Protection",
+      "category_id": "cat-mcb",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 2
+      },
+      "required_specs": {
+        "rated_current_a": {
+          "value": 16,
+          "operator": "eq",
+          "unit": "A"
+        },
+        "poles": 2
+      }
+    },
+    {
+      "id": "rule-ct",
+      "name": "Current Transformers",
+      "description": "Three current transformers for three-phase metering",
+      "category": "Panel Components",
+      "category_id": "cat-ct",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 3
+      },
+      "required_specs": {},
+      "notes": "Verify CT ratio, accuracy class, burden and meter compatibility."
+    },
+    {
+      "id": "rule-ct-terminal",
+      "name": "CT Shorting Terminals",
+      "description": "Three CT shorting terminals",
+      "category": "Panel Components",
+      "category_id": "cat-ct-terminal",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 3
+      },
+      "required_specs": {}
+    },
+    {
+      "id": "rule-smps",
+      "name": "SMPS 24VDC",
+      "description": "One 24V DC control power supply",
+      "category": "Panel Components",
+      "category_id": "cat-smps",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "input_voltage_v": {
+          "value": "$control_voltage",
+          "operator": "eq",
+          "unit": "V AC"
+        },
+        "output_voltage_v": {
+          "value": 24,
+          "operator": "eq",
+          "unit": "V DC"
+        }
+      },
+      "notes": "Verify actual DC control load and required output current."
+    },
+    {
+      "id": "rule-estop",
+      "name": "Emergency Stop",
+      "description": "One latching emergency stop mushroom pushbutton",
+      "category": "Safety",
+      "category_id": "cat-estop",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "action": "latching"
+      },
+      "notes": "Verify safety circuit architecture and contact requirements."
+    },
+    {
+      "id": "rule-spp",
+      "name": "Single Phase Preventor",
+      "description": "One phase monitoring relay",
+      "category": "Protection",
+      "category_id": "cat-spp",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "voltage_v": {
+          "value": "$supply_voltage",
+          "operator": "eq",
+          "unit": "V AC"
+        }
+      }
+    },
+    {
+      "id": "rule-thermostat",
+      "name": "Panel Thermostat",
+      "description": "One panel temperature monitoring thermostat",
+      "category": "Panel Components",
+      "category_id": "cat-thermostat",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {},
+      "notes": "Verify switching temperature range and contact ratings."
+    },
+    {
+      "id": "rule-mfm",
+      "name": "Multi-Function Meter",
+      "description": "One multi-function electrical parameter meter",
+      "category": "Panel Components",
+      "category_id": "cat-mfm",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {}
+    },
+    {
+      "id": "rule-voltage-relay",
+      "name": "Voltage Relay",
+      "description": "One under-voltage and over-voltage protection relay",
+      "category": "Protection",
+      "category_id": "cat-voltage-relay",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {}
+    },
+    {
+      "id": "rule-busbar",
+      "name": "Copper Busbar",
+      "description": "Copper busbar for main power distribution",
+      "category": "Panel Components",
+      "category_id": "cat-busbar",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {},
+      "notes": "Verify current capacity, fault withstand, dimensions and required length."
+    },
+    {
+      "id": "rule-cable-tray",
+      "name": "Cable Tray",
+      "description": "Cable management tray for internal wiring",
+      "category": "Panel Components",
+      "category_id": "cat-cable-tray",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {},
+      "notes": "Verify actual tray dimensions and installation length."
+    },
+    {
+      "id": "rule-pilot-run",
+      "name": "Pilot Light — Run (Green)",
+      "description": "One green run indicator per pump",
+      "category": "Indicators",
+      "category_id": "cat-pilot-light",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 1,
+        "variable": "pump_count",
+        "constant": 0
+      },
+      "required_specs": {
+        "color": "green",
+        "voltage_v": {
+          "value": "$control_voltage",
+          "operator": "eq",
+          "unit": "V"
+        }
+      },
+      "notes": "Verify AC/DC supply type."
+    },
+    {
+      "id": "rule-pilot-trip",
+      "name": "Pilot Light — Trip (Red)",
+      "description": "One red trip indicator per pump",
+      "category": "Indicators",
+      "category_id": "cat-pilot-light",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 1,
+        "variable": "pump_count",
+        "constant": 0
+      },
+      "required_specs": {
+        "color": "red",
+        "voltage_v": {
+          "value": "$control_voltage",
+          "operator": "eq",
+          "unit": "V"
+        }
+      },
+      "notes": "Verify AC/DC supply type."
+    },
+    {
+      "id": "rule-pilot-auto",
+      "name": "Pilot Light — Auto (Blue)",
+      "description": "One blue auto-mode indicator per pump",
+      "category": "Indicators",
+      "category_id": "cat-pilot-light",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 1,
+        "variable": "pump_count",
+        "constant": 0
+      },
+      "required_specs": {
+        "color": "blue",
+        "voltage_v": {
+          "value": "$control_voltage",
+          "operator": "eq",
+          "unit": "V"
+        }
+      },
+      "notes": "Verify AC/DC supply type."
+    },
+    {
+      "id": "rule-selector-switch",
+      "name": "Selector Switch",
+      "description": "One three-position stay-put selector switch per pump",
+      "category": "Indicators",
+      "category_id": "cat-selector-switch",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 1,
+        "variable": "pump_count",
+        "constant": 0
+      },
+      "required_specs": {
+        "positions": 3,
+        "action": "stay-put"
+      }
+    },
+    {
+      "id": "rule-terminal-25",
+      "name": "Terminal Blocks 2.5 sqmm",
+      "description": "20 control terminals per pump plus 20 panel terminals",
+      "category": "Terminal Blocks",
+      "category_id": "cat-terminal-block",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 20,
+        "variable": "pump_count",
+        "constant": 20
+      },
+      "required_specs": {
+        "conductor_size_sqmm": {
+          "value": 2.5,
+          "operator": "eq",
+          "unit": "mm²"
+        }
+      },
+      "notes": "Verify supported conductor range and current rating."
+    },
+    {
+      "id": "rule-terminal-10",
+      "name": "Terminal Blocks 10 sqmm",
+      "description": "Six power terminals per pump",
+      "category": "Terminal Blocks",
+      "category_id": "cat-terminal-block",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 6,
+        "variable": "pump_count",
+        "constant": 0
+      },
+      "required_specs": {
+        "conductor_size_sqmm": {
+          "value": 10,
+          "operator": "eq",
+          "unit": "mm²"
+        }
+      },
+      "notes": "Verify supported conductor range and current rating."
+    },
+    {
+      "id": "rule-exhaust-fan-small",
+      "name": "Exhaust Fan (1–2 pumps)",
+      "description": "One exhaust fan for panels with up to two pumps",
+      "category": "Ventilation",
+      "category_id": "cat-exhaust-fan",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "numeric",
+        "variable": "pump_count",
+        "operator": "lte",
+        "value": 2
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {},
+      "notes": "Verify actual heat dissipation and fan airflow requirements."
+    },
+    {
+      "id": "rule-exhaust-fan-large",
+      "name": "Exhaust Fan (3+ pumps)",
+      "description": "Two exhaust fans for panels with three or more pumps",
+      "category": "Ventilation",
+      "category_id": "cat-exhaust-fan",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "numeric",
+        "variable": "pump_count",
+        "operator": "gte",
+        "value": 3
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 2
+      },
+      "required_specs": {},
+      "notes": "Verify actual heat dissipation and fan airflow requirements."
+    },
+    {
+      "id": "rule-booster-pressure-sensor",
+      "name": "Pressure Sensor (Booster Application)",
+      "description": "One pressure transmitter with 4-20mA output",
+      "category": "Application-Specific",
+      "category_id": "cat-pressure-sensor",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "string",
+        "variable": "application_type",
+        "operator": "eq",
+        "value": "Booster"
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "output_signal": "4-20mA"
+      },
+      "notes": "Verify pressure range, supply voltage and process connection."
+    },
+    {
+      "id": "rule-drain-level-sensor",
+      "name": "Level Sensor (Drain Application)",
+      "description": "One level sensor for Drain applications",
+      "category": "Application-Specific",
+      "category_id": "cat-level-sensor",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "string",
+        "variable": "application_type",
+        "operator": "eq",
+        "value": "Drain"
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {},
+      "notes": "Verify sensing technology, measuring range and output signal."
+    },
+    {
+      "id": "rule-hvac-flow-sensor",
+      "name": "Flow Sensor (HVAC Application)",
+      "description": "One flow sensor with 4-20mA output",
+      "category": "Application-Specific",
+      "category_id": "cat-flow-sensor",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": {
+        "type": "string",
+        "variable": "application_type",
+        "operator": "eq",
+        "value": "HVAC"
+      },
+      "quantity_formula": {
+        "base_multiplier": 0,
+        "variable": null,
+        "constant": 1
+      },
+      "required_specs": {
+        "output_signal": "4-20mA"
+      },
+      "notes": "Verify flow range, supply voltage and pipe compatibility."
+    },
+    {
+      "id": "rule-panel-enclosure",
+      "name": "Panel Enclosure",
+      "description": "Panel enclosure quantity based on calculated enclosure count",
+      "category": "Enclosure",
+      "category_id": "cat-enclosure",
+      "scope": "panel",
+      "is_mandatory": true,
+      "is_enabled": true,
+      "condition": null,
+      "quantity_formula": {
+        "base_multiplier": 1,
+        "variable": "enclosure_count",
+        "constant": 0
+      },
+      "required_specs": {
+        "ip_rating": {
+          "value": "$enclosure_ip",
+          "operator": "eq"
+        }
+      },
+      "notes": "Verify enclosure dimensions, heat dissipation and installation requirements."
+    }
+  ]
+}

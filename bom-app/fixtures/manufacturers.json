@@ -1,0 +1,16 @@
+[
+  {"id": "mfg-elmex",        "name": "ELMEX",         "country": "India",   "website": null},
+  {"id": "mfg-rittal",       "name": "RITTAL",        "country": "Germany", "website": "https://www.rittal.com"},
+  {"id": "mfg-reputed",      "name": "Reputed",       "country": null,      "website": null},
+  {"id": "mfg-trinitytch",   "name": "TRINITY TOUCH", "country": "India",   "website": null},
+  {"id": "mfg-sahara",       "name": "SAHARA",        "country": "India",   "website": null},
+  {"id": "mfg-hicool",       "name": "HICOOL",        "country": "India",   "website": null},
+  {"id": "mfg-jainson",      "name": "JAINSON",       "country": "India",   "website": null},
+  {"id": "mfg-teknic",       "name": "TEKNIC",        "country": "India",   "website": null},
+  {"id": "mfg-nhp",          "name": "NHP",           "country": "India",   "website": null},
+  {"id": "mfg-abb",          "name": "ABB",           "country": "Sweden",  "website": "https://www.abb.com"},
+  {"id": "mfg-gic",          "name": "GIC",           "country": "India",   "website": null},
+  {"id": "mfg-wilo",         "name": "WILO",          "country": "Germany", "website": "https://www.wilo.com"},
+  {"id": "mfg-schutz",       "name": "SCHUTZ",        "country": "India",   "website": null},
+  {"id": "mfg-selec",        "name": "Selec",         "country": "India",   "website": "https://www.selec.com"}
+]

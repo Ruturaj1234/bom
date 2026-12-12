@@ -1,0 +1,2006 @@
+[
+  {
+    "id": "prod-terminal-25",
+    "name": "CLIPON TERMINAL 2.5 SQMM",
+    "normalized_name": "clipon terminal 2.5 sqmm",
+    "category_id": "cat-terminal-block",
+    "manufacturer_id": "mfg-elmex",
+    "part_number": null,
+    "description": "Clipon screw terminal block 2.5 sq mm conductor",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "conductor_size_sqmm",
+        "value": 2.5,
+        "unit": "mm²",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-enclosure-1000",
+    "name": "Panel Enclosure WHD 1000x1400x400mm",
+    "normalized_name": "panel enclosure whd 1000x1400x400mm",
+    "category_id": "cat-enclosure",
+    "manufacturer_id": "mfg-rittal",
+    "part_number": null,
+    "description": "Steel enclosure 1000mm wide, 1400mm height, 400mm depth",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "width_mm",
+        "value": 1000,
+        "unit": "mm",
+        "is_verified": true
+      },
+      {
+        "key": "height_mm",
+        "value": 1400,
+        "unit": "mm",
+        "is_verified": true
+      },
+      {
+        "key": "depth_mm",
+        "value": 400,
+        "unit": "mm",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-panel-stand",
+    "name": "Panel Stand WHD 1000x300x380mm",
+    "normalized_name": "panel stand whd 1000x300x380mm",
+    "category_id": "cat-panel-stand",
+    "manufacturer_id": "mfg-reputed",
+    "part_number": null,
+    "description": "Steel panel mounting stand",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-cable-tray",
+    "name": "Cable Tray 45x60mm",
+    "normalized_name": "cable tray 45x60mm",
+    "category_id": "cat-cable-tray",
+    "manufacturer_id": "mfg-trinitytch",
+    "part_number": null,
+    "description": "PVC cable management tray 45mm height x 60mm width",
+    "unit": "MTR",
+    "specifications": [
+      {
+        "key": "height_mm",
+        "value": 45,
+        "unit": "mm",
+        "is_verified": true
+      },
+      {
+        "key": "width_mm",
+        "value": 60,
+        "unit": "mm",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-busbar-25x10",
+    "name": "25x10mm Busbar",
+    "normalized_name": "25x10mm busbar",
+    "category_id": "cat-busbar",
+    "manufacturer_id": "mfg-reputed",
+    "part_number": null,
+    "description": "Copper busbar 25mm x 10mm cross section",
+    "unit": "MTR",
+    "specifications": [
+      {
+        "key": "width_mm",
+        "value": 25,
+        "unit": "mm",
+        "is_verified": true
+      },
+      {
+        "key": "thickness_mm",
+        "value": 10,
+        "unit": "mm",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-ct-160",
+    "name": "Current Transformer 160/5A 5VA",
+    "normalized_name": "current transformer 160/5a 5va",
+    "category_id": "cat-ct",
+    "manufacturer_id": "mfg-sahara",
+    "part_number": null,
+    "description": "Current transformer ratio 160/5A, burden 5VA",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "primary_current_a",
+        "value": 160,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "secondary_current_a",
+        "value": 5,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "burden_va",
+        "value": 5,
+        "unit": "VA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-ct-terminal",
+    "name": "CT Shorting Terminal",
+    "normalized_name": "ct shorting terminal",
+    "category_id": "cat-ct-terminal",
+    "manufacturer_id": "mfg-elmex",
+    "part_number": null,
+    "description": "CT shorting terminal block for current transformer secondary circuit",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-exhaust-fan",
+    "name": "Exhaust Fan 230V AC",
+    "normalized_name": "exhaust fan 230v ac",
+    "category_id": "cat-exhaust-fan",
+    "manufacturer_id": "mfg-hicool",
+    "part_number": null,
+    "description": "Panel exhaust fan 230V AC",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "voltage_v",
+        "value": 230,
+        "unit": "V",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-fan-filter",
+    "name": "Fan Filter",
+    "normalized_name": "fan filter",
+    "category_id": "cat-fan-filter",
+    "manufacturer_id": "mfg-jainson",
+    "part_number": null,
+    "description": "Filter mat for panel ventilation fans",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-safety-grill",
+    "name": "Safety Grill for 4\" Fan",
+    "normalized_name": "safety grill for 4 fan",
+    "category_id": "cat-safety-grill",
+    "manufacturer_id": "mfg-reputed",
+    "part_number": null,
+    "description": "Metal safety grill for 4 inch panel fan opening",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-estop",
+    "name": "Emergency Stop Mushroom Pushbutton 40mm Latching",
+    "normalized_name": "emergency stop mushroom pushbutton 40mm latching",
+    "category_id": "cat-estop",
+    "manufacturer_id": "mfg-teknic",
+    "part_number": null,
+    "description": "Red mushroom head emergency stop pushbutton, 40mm, latching, panel mount",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "head_size_mm",
+        "value": 40,
+        "unit": "mm",
+        "is_verified": true
+      },
+      {
+        "key": "action",
+        "value": "latching",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-nc-element",
+    "name": "NC Element",
+    "normalized_name": "nc element",
+    "category_id": "cat-nc-element",
+    "manufacturer_id": "mfg-teknic",
+    "part_number": null,
+    "description": "Normally closed auxiliary contact element for pushbuttons",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "contact_type",
+        "value": "NC",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-smps-24v",
+    "name": "SMPS I/P 230VAC O/P 24VDC 3A",
+    "normalized_name": "smps ip 230vac op 24vdc 3a",
+    "category_id": "cat-smps",
+    "manufacturer_id": "mfg-nhp",
+    "part_number": null,
+    "description": "Switch mode power supply, input 230V AC, output 24V DC 3A",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "input_voltage_v",
+        "value": 230,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "output_voltage_v",
+        "value": 24,
+        "unit": "V DC",
+        "is_verified": true
+      },
+      {
+        "key": "output_current_a",
+        "value": 3,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-pilot-red",
+    "name": "Pilot Light Red 230V",
+    "normalized_name": "pilot light red 230v",
+    "category_id": "cat-pilot-light",
+    "manufacturer_id": "mfg-teknic",
+    "part_number": null,
+    "description": "Red LED pilot indicator light 230V AC",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "color",
+        "value": "red",
+        "is_verified": true
+      },
+      {
+        "key": "voltage_v",
+        "value": 230,
+        "unit": "V",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-pilot-yellow",
+    "name": "Pilot Light Yellow 230V",
+    "normalized_name": "pilot light yellow 230v",
+    "category_id": "cat-pilot-light",
+    "manufacturer_id": "mfg-teknic",
+    "part_number": null,
+    "description": "Yellow LED pilot indicator light 230V AC",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "color",
+        "value": "yellow",
+        "is_verified": true
+      },
+      {
+        "key": "voltage_v",
+        "value": 230,
+        "unit": "V",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-pilot-blue",
+    "name": "Pilot Light Blue 230V",
+    "normalized_name": "pilot light blue 230v",
+    "category_id": "cat-pilot-light",
+    "manufacturer_id": "mfg-teknic",
+    "part_number": null,
+    "description": "Blue LED pilot indicator light 230V AC",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "color",
+        "value": "blue",
+        "is_verified": true
+      },
+      {
+        "key": "voltage_v",
+        "value": 230,
+        "unit": "V",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-contactor-50a",
+    "name": "Power Contactor 50A Coil 230V AC",
+    "normalized_name": "power contactor 50a coil 230v ac",
+    "category_id": "cat-contactor",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "3-pole power contactor 50A, 230V AC coil",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 50,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_v",
+        "value": 230,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 3,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-contactor-block",
+    "name": "Contactor Block 2NO-2NC",
+    "normalized_name": "contactor block 2no-2nc",
+    "category_id": "cat-contactor-block",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Auxiliary contact block 2 normally open + 2 normally closed",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "no_contacts",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "nc_contacts",
+        "value": 2,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-mccb-160a",
+    "name": "MCCB 160A 4P",
+    "normalized_name": "mccb 160a 4p",
+    "category_id": "cat-mccb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Moulded case circuit breaker 160A, 4 pole",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 160,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 4,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-rotary-handle",
+    "name": "Extended Rotary Handle",
+    "normalized_name": "extended rotary handle",
+    "category_id": "cat-rotary-handle",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Extended rotary door interlock handle for MCCB",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-spreader-link",
+    "name": "Spreader Link for 160A MCCB",
+    "normalized_name": "spreader link for 160a mccb",
+    "category_id": "cat-spreader-link",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Spreader link accessory for 160A MCCB",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-spp",
+    "name": "Single Phase Preventor 3PH-3W 415VAC 50Hz",
+    "normalized_name": "single phase preventor 3ph-3w 415vac 50hz",
+    "category_id": "cat-spp",
+    "manufacturer_id": "mfg-gic",
+    "part_number": null,
+    "description": "3-phase 3-wire single phase preventer relay, 415V AC, 50Hz",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "voltage_v",
+        "value": 415,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "frequency_hz",
+        "value": 50,
+        "unit": "Hz",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-mcb-6a",
+    "name": "MCB 6A SP",
+    "normalized_name": "mcb 6a sp",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Miniature circuit breaker 6A single pole",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 6,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 1,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-mcb-16a-2p",
+    "name": "MCB 2P 16A",
+    "normalized_name": "mcb 2p 16a",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Miniature circuit breaker 16A 2 pole",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 16,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-mcb-63a-3p",
+    "name": "MCB TP C63A",
+    "normalized_name": "mcb tp c63a",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Miniature circuit breaker 63A triple pole, C curve",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 63,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 3,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-mpcb-40-54a",
+    "name": "MPCB 40-54A",
+    "normalized_name": "mpcb 40-54a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Motor protection circuit breaker adjustable 40A to 54A",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 40,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 54,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-mpcb-addon",
+    "name": "MPCB Side Addon Block 1NO-1NC",
+    "normalized_name": "mpcb side addon block 1no-1nc",
+    "category_id": "cat-mpcb-addon",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Side addon auxiliary contact block for MPCB, 1 NO + 1 NC",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "no_contacts",
+        "value": 1,
+        "is_verified": true
+      },
+      {
+        "key": "nc_contacts",
+        "value": 1,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-apd",
+    "name": "PCB APD-01 PLC Analog Protection Device",
+    "normalized_name": "pcb apd-01 plc analog protection device",
+    "category_id": "cat-apd",
+    "manufacturer_id": "mfg-wilo",
+    "part_number": "APD-01",
+    "description": "PLC-based analog protection device PCB",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-relay-module",
+    "name": "RLM02 Relay Module 2Way 2C/O 24VDC",
+    "normalized_name": "rlm02 relay module 2way 2c/o 24vdc",
+    "category_id": "cat-relay-module",
+    "manufacturer_id": "mfg-wilo",
+    "part_number": "RLM02",
+    "description": "2-way relay module with 2 changeover contacts, 24V DC coil",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "coil_voltage_v",
+        "value": 24,
+        "unit": "V DC",
+        "is_verified": true
+      },
+      {
+        "key": "changeover_contacts",
+        "value": 2,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-no-element",
+    "name": "NO Element",
+    "normalized_name": "no element",
+    "category_id": "cat-no-element",
+    "manufacturer_id": "mfg-teknic",
+    "part_number": null,
+    "description": "Normally open auxiliary contact element for panel pushbuttons",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "contact_type",
+        "value": "NO",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-selector-switch",
+    "name": "Selector Switch 3 Position Stay Put",
+    "normalized_name": "selector switch 3 position stay put",
+    "category_id": "cat-selector-switch",
+    "manufacturer_id": "mfg-teknic",
+    "part_number": null,
+    "description": "3-position stay-put rotary selector switch",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "positions",
+        "value": 3,
+        "is_verified": true
+      },
+      {
+        "key": "action",
+        "value": "stay-put",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-star-delta-timer",
+    "name": "Star Delta Timer 240-415V AC 3-30 Sec",
+    "normalized_name": "star delta timer 240-415v ac 3-30 sec",
+    "category_id": "cat-star-delta-timer",
+    "manufacturer_id": "mfg-gic",
+    "part_number": null,
+    "description": "On-delay timer for star-delta starting, 240–415V AC, 3–30 second range",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "voltage_range_v",
+        "value": "240-415",
+        "is_verified": true
+      },
+      {
+        "key": "time_range_sec",
+        "value": "3-30",
+        "is_verified": true
+      },
+      {
+        "key": "control_voltage_min_v",
+        "value": 240,
+        "is_verified": true,
+        "unit": "V AC"
+      },
+      {
+        "key": "control_voltage_max_v",
+        "value": 415,
+        "is_verified": true,
+        "unit": "V AC"
+      }
+    ]
+  },
+  {
+    "id": "prod-thermostat",
+    "name": "Thermostat 250 Deg Cen",
+    "normalized_name": "thermostat 250 deg cen",
+    "category_id": "cat-thermostat",
+    "manufacturer_id": "mfg-schutz",
+    "part_number": null,
+    "description": "Panel thermostat, 250°C maximum temperature, bimetallic",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "max_temp_c",
+        "value": 250,
+        "unit": "°C",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-wilo-controller",
+    "name": "Controller Wilo 16DI+2AI/14DO+1AO 24VDC",
+    "normalized_name": "controller wilo 16di+2ai/14do+1ao 24vdc",
+    "category_id": "cat-plc-controller",
+    "manufacturer_id": "mfg-wilo",
+    "part_number": null,
+    "description": "Wilo PLC controller: 16 digital inputs, 2 analog inputs, 14 digital outputs, 1 analog output, 24V DC",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "digital_inputs",
+        "value": 16,
+        "is_verified": true
+      },
+      {
+        "key": "analog_inputs",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "digital_outputs",
+        "value": 14,
+        "is_verified": true
+      },
+      {
+        "key": "analog_outputs",
+        "value": 1,
+        "is_verified": true
+      },
+      {
+        "key": "supply_voltage_v",
+        "value": 24,
+        "unit": "V DC",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-mfm",
+    "name": "Multi-Function Meter",
+    "normalized_name": "multi-function meter",
+    "category_id": "cat-mfm",
+    "manufacturer_id": "mfg-selec",
+    "part_number": null,
+    "description": "Multi-function power meter measuring voltage, current, power factor, energy",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-voltage-relay",
+    "name": "Under Voltage Over Voltage Relay",
+    "normalized_name": "under voltage over voltage relay",
+    "category_id": "cat-voltage-relay",
+    "manufacturer_id": "mfg-gic",
+    "part_number": null,
+    "description": "Combined under/over voltage protection relay",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-vfd-abb-22kw",
+    "name": "ACS560 Standard Drive 22kW IP21",
+    "normalized_name": "acs560 standard drive 22kw ip21",
+    "category_id": "cat-vfd",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "ACS560-01-046A-4",
+    "description": "ABB ACS560 variable frequency drive 22kW, 400V 3-phase input, IP21 enclosure",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_power_kw",
+        "value": 22,
+        "unit": "kW",
+        "is_verified": true
+      },
+      {
+        "key": "input_voltage_v",
+        "value": 400,
+        "unit": "V",
+        "is_verified": true
+      },
+      {
+        "key": "ip_rating",
+        "value": "IP21",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-di-expansion",
+    "name": "Digital Input Expansion Module",
+    "normalized_name": "digital input expansion module",
+    "category_id": "cat-plc-expansion",
+    "manufacturer_id": "mfg-wilo",
+    "part_number": null,
+    "description": "Digital input expansion module for Wilo PLC controller",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-ai-expansion",
+    "name": "Analog Input Expansion Module",
+    "normalized_name": "analog input expansion module",
+    "category_id": "cat-plc-expansion",
+    "manufacturer_id": "mfg-wilo",
+    "part_number": null,
+    "description": "Analog input expansion module for Wilo PLC controller",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-led-fascia",
+    "name": "PCB LED Fascia 4 Pump SS02",
+    "normalized_name": "pcb led fascia 4 pump ss02",
+    "category_id": "cat-led-fascia",
+    "manufacturer_id": "mfg-wilo",
+    "part_number": "SS02",
+    "description": "LED fascia PCB for 4-pump panel SS02 configuration",
+    "unit": "EA",
+    "specifications": []
+  },
+  {
+    "id": "prod-terminal-10",
+    "name": "Terminal Block 10 sqmm",
+    "normalized_name": "terminal block 10 sqmm",
+    "category_id": "cat-terminal-block",
+    "manufacturer_id": "mfg-elmex",
+    "part_number": null,
+    "description": "Screw terminal block 10 sq mm conductor",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "conductor_size_sqmm",
+        "value": 10,
+        "unit": "mm²",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1001",
+    "name": "ABB MS132-0.16 MPCB 0.1-0.16A",
+    "normalized_name": "abb ms132-0.16 mpcb 0.1-0.16a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1001",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1001/ms132-0-16-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 0.1,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 0.16,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1002",
+    "name": "ABB MS132-0.25 MPCB 0.16-0.25A",
+    "normalized_name": "abb ms132-0.25 mpcb 0.16-0.25a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1002",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1002/ms132-0-25-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 0.16,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 0.25,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1003",
+    "name": "ABB MS132-0.4 MPCB 0.25-0.4A",
+    "normalized_name": "abb ms132-0.4 mpcb 0.25-0.4a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1003",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1003/ms132-0-4-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 0.25,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 0.4,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1005",
+    "name": "ABB MS132-1.0 MPCB 0.63-1A",
+    "normalized_name": "abb ms132-1.0 mpcb 0.63-1a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1005",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1005/ms132-1-0-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 0.63,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 1,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1006",
+    "name": "ABB MS132-1.6 MPCB 1-1.6A",
+    "normalized_name": "abb ms132-1.6 mpcb 1-1.6a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1006",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1006/ms132-1-6-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 1,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 1.6,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1007",
+    "name": "ABB MS132-2.5 MPCB 1.6-2.5A",
+    "normalized_name": "abb ms132-2.5 mpcb 1.6-2.5a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1007",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1007/ms132-2-5-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 1.6,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 2.5,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1008",
+    "name": "ABB MS132-4.0 MPCB 2.5-4A",
+    "normalized_name": "abb ms132-4.0 mpcb 2.5-4a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1008",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1008/ms132-4-0-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 2.5,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 4,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1009",
+    "name": "ABB MS132-6.3 MPCB 4-6.3A",
+    "normalized_name": "abb ms132-6.3 mpcb 4-6.3a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1009",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1009/ms132-6-3-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 4,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 6.3,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1010",
+    "name": "ABB MS132-10 MPCB 6.3-10A",
+    "normalized_name": "abb ms132-10 mpcb 6.3-10a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1010",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1010/ms132-10-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 6.3,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 10,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1012",
+    "name": "ABB MS132-12 MPCB 8-12A",
+    "normalized_name": "abb ms132-12 mpcb 8-12a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1012",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1012/ms132-12-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 8,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 12,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1011",
+    "name": "ABB MS132-16 MPCB 10-16A",
+    "normalized_name": "abb ms132-16 mpcb 10-16a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1011",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1011/ms132-16-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 10,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 16,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1013",
+    "name": "ABB MS132-20 MPCB 16-20A",
+    "normalized_name": "abb ms132-20 mpcb 16-20a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1013",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1013/ms132-20-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 16,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 20,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1014",
+    "name": "ABB MS132-25 MPCB 20-25A",
+    "normalized_name": "abb ms132-25 mpcb 20-25a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1014",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1014/ms132-25-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 20,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 25,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sam350000r1015",
+    "name": "ABB MS132-32 MPCB 25-32A",
+    "normalized_name": "abb ms132-32 mpcb 25-32a",
+    "category_id": "cat-mpcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SAM350000R1015",
+    "description": "Manual motor starter; check breaking capacity and coordination for installation. Manufacturer reference: https://shop.in.abb.com/1sam350000r1015/ms132-32-manual-motor-starter.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "current_range_min_a",
+        "value": 25,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "current_range_max_a",
+        "value": 32,
+        "unit": "A",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sda080844r1",
+    "name": "ABB XT1N 160 TMD 25A 4P",
+    "normalized_name": "abb xt1n 160 tmd 25a 4p",
+    "category_id": "cat-mccb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SDA080844R1",
+    "description": "Thermomagnetic MCCB, 160 A frame; listed current is trip-unit nominal rating, not frame size. Manufacturer reference: https://shop.in.abb.com/1sda080844r1/xt1n-160-tmd-25-450-4p-f-f.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 25,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 4,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sda067421r1",
+    "name": "ABB XT1N 160 TMD 50A 4P",
+    "normalized_name": "abb xt1n 160 tmd 50a 4p",
+    "category_id": "cat-mccb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SDA067421R1",
+    "description": "Thermomagnetic MCCB, 160 A frame; listed current is trip-unit nominal rating, not frame size. Manufacturer reference: https://shop.in.abb.com/1sda067421r1/xt1n-160-tmd-50-500-4p-f-f.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 50,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 4,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sda067422r1",
+    "name": "ABB XT1N 160 TMD 63A 4P",
+    "normalized_name": "abb xt1n 160 tmd 63a 4p",
+    "category_id": "cat-mccb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SDA067422R1",
+    "description": "Thermomagnetic MCCB, 160 A frame; listed current is trip-unit nominal rating, not frame size. Manufacturer reference: https://shop.in.abb.com/1sda067422r1/xt1n-160-tmd-63-630-4p-f-f.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 63,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 4,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sda067423r1",
+    "name": "ABB XT1N 160 TMD 80A 4P",
+    "normalized_name": "abb xt1n 160 tmd 80a 4p",
+    "category_id": "cat-mccb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SDA067423R1",
+    "description": "Thermomagnetic MCCB, 160 A frame; listed current is trip-unit nominal rating, not frame size. Manufacturer reference: https://shop.in.abb.com/1sda067423r1/xt1n-160-tmd-80-800-4p-f-f.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 80,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 4,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sda067424r1",
+    "name": "ABB XT1N 160 TMD 100A 4P",
+    "normalized_name": "abb xt1n 160 tmd 100a 4p",
+    "category_id": "cat-mccb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SDA067424R1",
+    "description": "Thermomagnetic MCCB, 160 A frame; listed current is trip-unit nominal rating, not frame size. Manufacturer reference: https://shop.in.abb.com/1sda067424r1/xt1n-160-tmd-100-1000-4p-f-f.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 100,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 4,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sda067427r1",
+    "name": "ABB XT1N 160 TMD 125A 4P",
+    "normalized_name": "abb xt1n 160 tmd 125a 4p",
+    "category_id": "cat-mccb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SDA067427R1",
+    "description": "Thermomagnetic MCCB, 160 A frame; listed current is trip-unit nominal rating, not frame size. Manufacturer reference: https://shop.in.abb.com/1sda067427r1/xt1n-160-tmd-125-1250-4p-f-f-inn-100.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 125,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 4,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sda067428r1",
+    "name": "ABB XT1N 160 TMD 160A 4P",
+    "normalized_name": "abb xt1n 160 tmd 160a 4p",
+    "category_id": "cat-mccb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SDA067428R1",
+    "description": "Thermomagnetic MCCB, 160 A frame; listed current is trip-unit nominal rating, not frame size. Manufacturer reference: https://shop.in.abb.com/1sda067428r1/xt1n-160-tmd-160-1600-4p-f-f-inn-100.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 160,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 4,
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-2cds252001r0024",
+    "name": "ABB S202-C2 MCB 2P",
+    "normalized_name": "abb s202-c2 mcb 2p",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "2CDS252001R0024",
+    "description": "Two-pole miniature circuit breaker; verify voltage and applicable breaking-capacity standard. Manufacturer reference: https://shop.in.abb.com/2cds252001r0024/miniature-circuit-breaker-s200-2p-c-2-ampere.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 2,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      },
+      {
+        "key": "breaking_capacity_ka",
+        "value": 6,
+        "unit": "kA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-2cds252001r0064",
+    "name": "ABB S202-C6 MCB 2P",
+    "normalized_name": "abb s202-c6 mcb 2p",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "2CDS252001R0064",
+    "description": "Two-pole miniature circuit breaker; verify voltage and applicable breaking-capacity standard. Manufacturer reference: https://shop.in.abb.com/2cds252001r0064/miniature-circuit-breaker-s200-2p-c-6-ampere.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 6,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      },
+      {
+        "key": "breaking_capacity_ka",
+        "value": 6,
+        "unit": "kA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-2cds252001r0104",
+    "name": "ABB S202-C10 MCB 2P",
+    "normalized_name": "abb s202-c10 mcb 2p",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "2CDS252001R0104",
+    "description": "Two-pole miniature circuit breaker; verify voltage and applicable breaking-capacity standard. Manufacturer reference: https://shop.in.abb.com/2cds252001r0104/miniature-circuit-breaker-s200-2p-c-10-ampere.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 10,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      },
+      {
+        "key": "breaking_capacity_ka",
+        "value": 6,
+        "unit": "kA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-2cds252001r0164",
+    "name": "ABB S202-C16 MCB 2P",
+    "normalized_name": "abb s202-c16 mcb 2p",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "2CDS252001R0164",
+    "description": "Two-pole miniature circuit breaker; verify voltage and applicable breaking-capacity standard. Manufacturer reference: https://shop.in.abb.com/2cds252001r0164/miniature-circuit-breaker-s200-2p-c-16-ampere.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 16,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      },
+      {
+        "key": "breaking_capacity_ka",
+        "value": 6,
+        "unit": "kA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-2cds252001r0324",
+    "name": "ABB S202-C32 MCB 2P",
+    "normalized_name": "abb s202-c32 mcb 2p",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "2CDS252001R0324",
+    "description": "Two-pole miniature circuit breaker; verify voltage and applicable breaking-capacity standard. Manufacturer reference: https://shop.in.abb.com/2cds252001r0324/miniature-circuit-breaker-s200-2p-c-32-ampere.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 32,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      },
+      {
+        "key": "breaking_capacity_ka",
+        "value": 6,
+        "unit": "kA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-2cds252001r0824",
+    "name": "ABB S202-C100 MCB 2P",
+    "normalized_name": "abb s202-c100 mcb 2p",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "2CDS252001R0824",
+    "description": "Two-pole miniature circuit breaker; verify voltage and applicable breaking-capacity standard. Manufacturer reference: https://shop.in.abb.com/2cds252001r0824/miniature-circuit-breaker-s200-80-100a-2p-c-100-ampere.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 100,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      },
+      {
+        "key": "breaking_capacity_ka",
+        "value": 6,
+        "unit": "kA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-2cds272001r0044",
+    "name": "ABB S202M-C4 MCB 2P",
+    "normalized_name": "abb s202m-c4 mcb 2p",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "2CDS272001R0044",
+    "description": "Two-pole miniature circuit breaker; verify voltage and applicable breaking-capacity standard. Manufacturer reference: https://shop.in.abb.com/2cds272001r0044/miniature-circuit-breaker-s200m-2p-c-4-ampere.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 4,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      },
+      {
+        "key": "breaking_capacity_ka",
+        "value": 10,
+        "unit": "kA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-2cds272001r0064",
+    "name": "ABB S202M-C6 MCB 2P",
+    "normalized_name": "abb s202m-c6 mcb 2p",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "2CDS272001R0064",
+    "description": "Two-pole miniature circuit breaker; verify voltage and applicable breaking-capacity standard. Manufacturer reference: https://shop.in.abb.com/2cds272001r0064/miniature-circuit-breaker-s200m-2p-c-6-ampere.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 6,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      },
+      {
+        "key": "breaking_capacity_ka",
+        "value": 10,
+        "unit": "kA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-2cds272001r0164",
+    "name": "ABB S202M-C16 MCB 2P",
+    "normalized_name": "abb s202m-c16 mcb 2p",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "2CDS272001R0164",
+    "description": "Two-pole miniature circuit breaker; verify voltage and applicable breaking-capacity standard. Manufacturer reference: https://shop.in.abb.com/2cds272001r0164/miniature-circuit-breaker-s200m-2p-c-16-ampere.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 16,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      },
+      {
+        "key": "breaking_capacity_ka",
+        "value": 10,
+        "unit": "kA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-2cds272001r0204",
+    "name": "ABB S202M-C20 MCB 2P",
+    "normalized_name": "abb s202m-c20 mcb 2p",
+    "category_id": "cat-mcb",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "2CDS272001R0204",
+    "description": "Two-pole miniature circuit breaker; verify voltage and applicable breaking-capacity standard. Manufacturer reference: https://shop.in.abb.com/2cds272001r0204/miniature-circuit-breaker-s200m-2p-c-20-ampere.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "rated_current_a",
+        "value": 20,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "poles",
+        "value": 2,
+        "is_verified": true
+      },
+      {
+        "key": "trip_curve",
+        "value": "C",
+        "is_verified": true
+      },
+      {
+        "key": "breaking_capacity_ka",
+        "value": 10,
+        "unit": "kA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sfa619403r5232",
+    "name": "ABB CL2-523G Green Pilot Light 230V AC",
+    "normalized_name": "abb cl2-523g green pilot light 230v ac",
+    "category_id": "cat-pilot-light",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SFA619403R5232",
+    "description": "Green illuminated pilot indicator. Manufacturer reference: https://empower.abb.com/ecatalog/ec/EN_NA/p/1SFA619403R5232",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "color",
+        "value": "green",
+        "is_verified": true
+      },
+      {
+        "key": "voltage_v",
+        "value": 230,
+        "unit": "V AC",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sfa619402r5232",
+    "name": "ABB CL-523G Green Pilot Light 230V AC",
+    "normalized_name": "abb cl-523g green pilot light 230v ac",
+    "category_id": "cat-pilot-light",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SFA619402R5232",
+    "description": "Green illuminated pilot indicator. Manufacturer reference: https://shop.in.abb.com/1sfa619402r5232/pilot-light-cl-523g-230v-a-c.html",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "color",
+        "value": "green",
+        "is_verified": true
+      },
+      {
+        "key": "voltage_v",
+        "value": 230,
+        "unit": "V AC",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sfa619403r6232",
+    "name": "ABB CL2-623G Green Pilot Light 230V AC",
+    "normalized_name": "abb cl2-623g green pilot light 230v ac",
+    "category_id": "cat-pilot-light",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SFA619403R6232",
+    "description": "Green illuminated pilot indicator. Manufacturer reference: https://empower.abb.com/ecatalog/ec/EN_NA/p/1SFA619403R6232",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "color",
+        "value": "green",
+        "is_verified": true
+      },
+      {
+        "key": "voltage_v",
+        "value": 230,
+        "unit": "V AC",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-261gs-gauge-pressure-transmitter",
+    "name": "ABB 261GS Gauge Pressure Transmitter",
+    "normalized_name": "abb 261gs gauge pressure transmitter",
+    "category_id": "cat-pressure-sensor",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Product family with 4–20 mA output; exact order code, pressure range and process connection require selection. Manufacturer reference: https://new.abb.com/products/measurement-products/pressure/gauge-pressure-transmitters/261gs-gauge-pressure-transmitter",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "output_signal",
+        "value": "4-20mA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-pgp100-gauge-pressure-transmitter",
+    "name": "ABB PGP100 Gauge Pressure Transmitter",
+    "normalized_name": "abb pgp100 gauge pressure transmitter",
+    "category_id": "cat-pressure-sensor",
+    "manufacturer_id": "mfg-abb",
+    "part_number": null,
+    "description": "Product family with 4–20 mA output; exact order code, pressure range and process connection require selection. Manufacturer reference: https://new.abb.com/products/measurement-products/pressure/gauge-pressure-transmitters/pgp100-gauge-pressure-transmitter",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "output_signal",
+        "value": "4-20mA",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sbl237001r1300",
+    "name": "ABB AF26-30-00-13 Contactor",
+    "normalized_name": "abb af26-30-00-13 contactor",
+    "category_id": "cat-contactor",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SBL237001R1300",
+    "description": "Three-pole contactor with 100–250 V AC/DC control range (230 V AC supported). Verify application-specific ratings and coordination. Manufacturer reference: https://shop.in.abb.com/automation-control/contactors/contactors-100a/1sbl237001r1300/af26-30-00-13-100-250v50-60hz-dc-contactor.html AC-3 current at 415 V, 60 °C per ABB product page.",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "poles",
+        "value": 3,
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_v",
+        "value": 230,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_min_v",
+        "value": 100,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_max_v",
+        "value": 250,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "rated_current_a",
+        "value": 26,
+        "is_verified": true,
+        "unit": "A"
+      },
+      {
+        "key": "utilization_category",
+        "value": "AC-3",
+        "is_verified": true
+      },
+      {
+        "key": "motor_operating_voltage_v",
+        "value": 415,
+        "is_verified": true,
+        "unit": "V"
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sbl277001r1300",
+    "name": "ABB AF30-30-00-13 Contactor",
+    "normalized_name": "abb af30-30-00-13 contactor",
+    "category_id": "cat-contactor",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SBL277001R1300",
+    "description": "Three-pole contactor with 100–250 V AC/DC control range (230 V AC supported). Verify application-specific ratings and coordination. Manufacturer reference: https://shop.in.abb.com/1sbl277001r1300/af30-30-00-13-100-250v50-60hz-dc-contactor.html AC-3 current at 415 V, 60 °C per ABB product page.",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "poles",
+        "value": 3,
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_v",
+        "value": 230,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_min_v",
+        "value": 100,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_max_v",
+        "value": 250,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "rated_current_a",
+        "value": 32,
+        "is_verified": true,
+        "unit": "A"
+      },
+      {
+        "key": "utilization_category",
+        "value": "AC-3",
+        "is_verified": true
+      },
+      {
+        "key": "motor_operating_voltage_v",
+        "value": 415,
+        "is_verified": true,
+        "unit": "V"
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sbl347001r1300",
+    "name": "ABB AF40-30-00-13 Contactor",
+    "normalized_name": "abb af40-30-00-13 contactor",
+    "category_id": "cat-contactor",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SBL347001R1300",
+    "description": "Three-pole contactor with 100–250 V AC/DC control range (230 V AC supported). Verify application-specific ratings and coordination. Manufacturer reference: https://shop.in.abb.com/automation-control/contactors/contactors-100a/1sbl347001r1300/af40-30-00-13-100-250v50-60hz-dc-contactor.html AC-3 current at 415 V, 60 °C per ABB product page.",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "poles",
+        "value": 3,
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_v",
+        "value": 230,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_min_v",
+        "value": 100,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_max_v",
+        "value": 250,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "rated_current_a",
+        "value": 40,
+        "unit": "A",
+        "is_verified": true
+      },
+      {
+        "key": "utilization_category",
+        "value": "AC-3",
+        "is_verified": true
+      },
+      {
+        "key": "motor_operating_voltage_v",
+        "value": 415,
+        "unit": "V",
+        "is_verified": true
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1sbl177001r1301",
+    "name": "ABB AF16-30-01-13 Contactor",
+    "normalized_name": "abb af16-30-01-13 contactor",
+    "category_id": "cat-contactor",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SBL177001R1301",
+    "description": "Three-pole contactor with 100–250 V AC/DC control range (230 V AC supported). Verify application-specific ratings and coordination. Manufacturer reference: https://shop.in.abb.com/automation-control/contactors/contactors-100a/1sbl177001r1301/af16-30-01-13-100-250v50-60hz-dc-contactor.html AC-3 current at 415 V, 60 °C per ABB product page.",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "poles",
+        "value": 3,
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_v",
+        "value": 230,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_min_v",
+        "value": 100,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "coil_voltage_max_v",
+        "value": 250,
+        "unit": "V AC",
+        "is_verified": true
+      },
+      {
+        "key": "rated_current_a",
+        "value": 18,
+        "is_verified": true,
+        "unit": "A"
+      },
+      {
+        "key": "utilization_category",
+        "value": "AC-3",
+        "is_verified": true
+      },
+      {
+        "key": "motor_operating_voltage_v",
+        "value": 415,
+        "is_verified": true,
+        "unit": "V"
+      }
+    ]
+  },
+  {
+    "id": "prod-abb-1svr740210r3300",
+    "name": "ABB CT-SDS.22P Star Delta Timer",
+    "normalized_name": "abb ct-sds.22p star delta timer",
+    "category_id": "cat-star-delta-timer",
+    "manufacturer_id": "mfg-abb",
+    "part_number": "1SVR740210R3300",
+    "description": "Star-delta timer, 24–240 V AC / 24–48 V DC control supply. Verify timing and contact load. Manufacturer reference: https://empower.abb.com/ecatalog/ec/EN_NA/p/1SVR740210R3300",
+    "unit": "EA",
+    "specifications": [
+      {
+        "key": "control_voltage_min_v",
+        "value": 24,
+        "is_verified": true,
+        "unit": "V AC"
+      },
+      {
+        "key": "control_voltage_max_v",
+        "value": 240,
+        "is_verified": true,
+        "unit": "V AC"
+      }
+    ]
+  }
+]
